@@ -16,6 +16,10 @@
                         {{ __('Principal') }}
                     </x-nav-link>
                 </div>
+
+                <x-nav-link :href="route('categorias.index')" :active="request()->routeIs('categorias.*')">
+                    {{ __('Categorías') }}
+                </x-nav-link>
             </div>
 
             <!-- Settings Dropdown -->
