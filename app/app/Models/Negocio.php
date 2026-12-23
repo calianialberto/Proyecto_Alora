@@ -34,4 +34,29 @@ class Negocio extends Model
     {
         return $this->hasMany(BloqueoHorario::class);
     }
+
+    public function servicios(): HasMany
+    {
+        return $this->hasMany(Servicio::class);
+    }
+
+    public function reservas(): HasMany
+    {
+        return $this->hasMany(Reserva::class);
+    }
+
+    public function valoraciones(): HasMany
+    {
+        return $this->hasMany(Valoracion::class);
+    }
+
+    public function favoritos(): HasMany
+    {
+        return $this->hasMany(Favorito::class);
+    }
+
+    public function listasEspera(): HasMany
+    {
+        return $this->hasMany(ListaEspera::class);
+    }
 }
