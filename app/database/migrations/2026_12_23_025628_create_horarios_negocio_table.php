@@ -14,7 +14,7 @@ return new class extends Migration
         Schema::create('horarios_negocio', function (Blueprint $table) {
             $table->id();
             $table->foreignId('negocio_id')->constrained('negocios')->cascadeOnDelete();
-            $table->tinyInteger('dia_semana'); // 1 lunes a 7 domingo
+            $table->tinyInteger('dia_semana');
             $table->time('hora_apertura');
             $table->time('hora_cierre');
             $table->timestamps();
