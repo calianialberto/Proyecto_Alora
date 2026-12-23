@@ -20,6 +20,10 @@
                 <x-nav-link :href="route('categorias.index')" :active="request()->routeIs('categorias.*')">
                     {{ __('Categorías') }}
                 </x-nav-link>
+
+                <x-nav-link :href="route('negocios.index')" :active="request()->routeIs('negocios.*')">
+                    {{ __('Negocios') }}
+                </x-nav-link>
             </div>
 
             <!-- Settings Dropdown -->
